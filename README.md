@@ -150,15 +150,15 @@ The selected Random Forest model was evaluated on 4,128 held-out test records.
 
 | Root Mean Squared Error (RMSE) | $47,197.67 |
 
-| RÂ² Score | 0.8291 |
+| R² Score | 0.8291 |
 
 
 
-The RÂ² score indicates that the model explains approximately 82.91% of the variance in the test-set target values.
+The R² score indicates that the model explains approximately 82.91% of the variance in the test-set target values.
 
 
 
-**Note:** RÂ² is not classification accuracy. These are regression evaluation metrics.
+**Note:** R² is not classification accuracy. These are regression evaluation metrics.
 
 
 
@@ -210,7 +210,7 @@ Clone the repository:
 
 ```bash
 
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/digambarkoli2004-art/California-House-Price-Prediction.git
 
 cd California-House-Price-Prediction
 
@@ -236,7 +236,7 @@ Activate it in Windows PowerShell:
 
 ```powershell
 
-..venvScriptsActivate.ps1
+.\.venv\Scripts\Activate.ps1
 
 ```
 
@@ -359,5 +359,6 @@ Generated model artifacts and prediction files are excluded from Git tracking by
 
 
 **Status:** Core training, model comparison, evaluation, and prediction pipeline implemented.
+
 
 

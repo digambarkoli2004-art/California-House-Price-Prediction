@@ -1,0 +1,17 @@
+[
+    {
+        "model": "Linear Regression",
+        "mean_cv_rmse": 69204.32092215857,
+        "std_cv_rmse": 2372.2512132439274
+    },
+    {
+        "model": "Decision Tree",
+        "mean_cv_rmse": 69072.80553705241,
+        "std_cv_rmse": 2292.678273223765
+    },
+    {
+        "model": "Random Forest",
+        "mean_cv_rmse": 49397.56033707019,
+        "std_cv_rmse": 2106.530429964768
+    }
+]

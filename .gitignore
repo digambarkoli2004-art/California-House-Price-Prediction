@@ -1,0 +1,40 @@
+﻿# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Generated outputs
+predictions.csv
+output.csv
+output1.csv
+feature_importance1.csv
+
+# Unrelated practice notebooks
+1_Trainig_on_iris-Copy1.ipynb
+2_measuring_accuracy.ipynb
+
+# Duplicate input file
+input - Copy.csv
+
+# Legacy scripts
+/main.py
+/main2.py
+/main3.py
+
+# Environment and editor files
+.env
+.vscode/
+.idea/
+
+# Local test input
+/input.csv

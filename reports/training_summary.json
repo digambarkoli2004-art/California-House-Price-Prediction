@@ -1,0 +1,6 @@
+{
+    "selected_model": "Random Forest",
+    "cross_validation_rmse": 49397.56033707019,
+    "training_records": 16512,
+    "test_records": 4128
+}
